@@ -1,0 +1,87 @@
+<chunk_splitter>
+**JOGO-Gx User Guide**
+To learn more about JOGO Health: [www.jogohealth.com](https://www.jogohealth.com)
+For Tech Support: support@jogohealth.com
+<chunk_splitter>
+**JOGO-Gx Kit Components**
+1. Adhesive electrodes
+2. Leads
+3. JOGO Gx Sensor(s)
+4. JOGO Gx Sensor charging dock(s) + Charging cable(s)
+5. Small and Large straps/harnesses
+6. Medical tape
+7. Alcohol pads
+8. Tablet with JOGO app + Charging cable
+9. Triple Port Wall Adapter
+<chunk_splitter>
+**The JOGO-Gx Sensor**
+* How the Sensor works**: Picks up signals passing through muscles; more muscle motor unit engagement results in a larger mV signal. Data is transmitted via Bluetooth to the Tablet.
+* Charging & Usage**: Charging takes 3-4 hours (overnight suggested). Sensors are sensitive to electrical interference from live cables and electronic devices like Smart Watches.
+<chunk_splitter>
+**JOGO-Gx Sensor Charging Dock**
+* When NOT connected to power**:
+* Green Light ON: Sensor has battery.
+* BLINKING: Very low battery.
+* OFF: No charge.
+* **When connected to power**:
+* Amber: Currently charging (ON) or complete (OFF).
+* Green: Transmitting signal (ON) or signal off (OFF).
+* Important Note: To prompt the sensor to transmit a BT signal, the dock must be connected to power while the Green Light is On and pressed.
+<chunk_splitter>
+**Preparing for a Session**
+1. Charge Sensor for at least 3 hours.
+2. Ensure Tablet is charged and connected to Wi-Fi.
+3. While docked and plugged in, press the Green Button to wake the Sensor.
+4. Remove Sensor from the dock.
+5. **Ensuring Bluetooth Connection**: Open JOGO App > Gear Icon > Device. Select the paired Sensor. If not communicating (yellow gear/blue check), select the name and click 'Yes' to connect. A solid Blue Dot indicates a proper connection.
+<chunk_splitter>
+**Patient Set Up**
+* Securing the Sensor**: Connect white and red leads to the sensor, place sensor in the harness, and secure the strap to the body.
+* Cleaning the Skin**: Identify the muscle belly, clean with alcohol to remove oils, dry skin, or lotions. Body hair does not need removal, but avoid scarred skin.
+<chunk_splitter>
+**Electrode Placement**
+Connect one electrode to each lead and place them adjacent/parallel to muscle fibers. Ensure they are close but not overlapping and flush against the skin without air pockets. Consistency in placement between sessions is vital.
+<chunk_splitter>
+**The JOGO App & Graph Displays**
+* Navigation**: Includes icons for Screenshot, Graph Display Toggle, Settings, Quick Rehab, and User Profile.
+* Graph Types**:
+* Waveform/Line Graph**: Most versatile; compatible with all Rehab features.
+* Ball Graph**: Similar to line graph; used with auditory feedback; not compatible with 'Freeze' rehab.
+* Bar Graph**: Records maximum mV-s; primarily for strengthening exercises.
+<chunk_splitter>
+**App Settings & Customization**
+* Graph Settings**: Adjust Grid View, Time Base (X-axis), and EMG Scale (Y-axis).
+* Rehab Tools**: Add targets (Constant, Predrawn, or Freeze), adjust EMG Offset, and set Boundary Mode Range or Audio.
+* Other Menus**: 'Device' for troubleshooting/connecting, 'Games' (Balloon/Finger) for specific rehab, and 'Customize' for screenshot watermarks and text styles.
+<chunk_splitter>
+**Remote Patient Management**
+Users can view line graph representations of previous sessions. Data is automatically stored in a secure cloud. Access via the "Session Date" in the Remote Patient Management Tab and selecting "View Graph".
+<chunk_splitter>
+**Basic Troubleshooting**
+Most issues are due to uncharged sensors. Quick fixes:
+* Charge all components.
+* Check internet connection.
+* Restart the JOGO App.
+* Reconnect the Sensor via the Device Tab.
+* Ensure the sensor is not on the dock during use.
+* Keep away from electronic interference.
+* Check electrode placement and skin cleanliness.
+<chunk_splitter>
+<chunk_splitter>
+**JOGO EMG Biofeedback Protocol for Migraine**
+* Objective**: To reduce the frequency, duration, and intensity of migraine episodes by training patients to recognize and voluntarily regulate muscle tension and, indirectly, the autonomic arousal. EMG biofeedback enables patients to gain awareness and control over stress-related neuromuscular activation patterns associated with migraine onset.
+* Mechanism of Action**: Migraine pathophysiology involves dysregulation of the trigeminovascular system, often accompanied by hyperactivation of cranial and cervical muscles such as the frontalis, temporalis, and upper trapezius. These are the muscles that are targeted for botulinum toxin injections, too.
+* How JOGO Works**: JOGO's EMG biofeedback system measures and displays real-time muscle activity, teaching patients to reduce excessive muscle tension. The biofeedback helps the brain recognize excessive muscle tension. Through repeated training, new neural pathways are formed that promote relaxation and pain modulation, ultimately reducing migraine frequency and intensity.
+<chunk_splitter>
+**Session Structure**
+* Session Duration**: The initial session typically lasts 60 minutes, with follow-up sessions lasting 30-45 minutes.
+* Frequency**: 1- 2 sessions per week.
+* Program Length**: 8 weeks (minimum 8 sessions, ideally 16 sessions with the provider, and 3 times a week practice at home using the JOGO device), 25-30 minutes.
+<chunk_splitter>
+**Protocol Phases**
+* Baseline Measurement (2 min)**: Record resting EMG for 90 seconds while the patient sits comfortably with eyes closed. Establish and document the baseline muscle activity.
+* Awareness Phase - Tension Recognition (2 min)**: Patient learns to recruit the 'exact' amount of motor units to touch a predetermined line through active muscle contraction.  This is practiced with eyes open and closed to internalize muscle tension. Live EMG traces display low, medium, and high tension levels.
+* Tension Discrimination (2 min)**: Guide the patient through brief actions (jaw clenching for temporalis, eyebrow raising for frontalis, shoulder shrug for trapezius) to demonstrate how movements escalate muscle activity. Patients intentionally increase, hold, and release tension.
+* Active Relaxation Training (15 min)**: Guide the patient in diaphragmatic breathing and progressive muscle relaxation. The goal is to reduce the baseline muscle tension to 30-40%.
+* Cool-Down/Review (3 min)**: Review EMG pattern and relaxation success. Reinforce awareness cues and assign home relaxation training with the JOGO device.
+<chunk_splitter>
